@@ -3,7 +3,7 @@
 
 ## Contacting support
 
-- Join our Overture [slack channel](http://slack.overture.bio/): Our support team is available on slack from 9 am to 5 pm Eastern Time, Monday to Friday
+Join our Overture [slack channel](http://slack.overture.bio/): Our support team is available on slack from 9 am to 5 pm Eastern Time, Monday to Friday
 
 ## Service level agreement:
 
