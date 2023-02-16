@@ -4,4 +4,4 @@ If you use Overture software in your projects, you can kindly acknowledge us by 
 
 Citation guideline
 
-> The research presented here uses Overture software components (www.overture.bio). Overture is an open-source data management software ecosystem developed by the Ontario Institute for Cancer Research (https://oicr.on.ca/).
+> ***The research presented here uses Overture software components (www.overture.bio). Overture is an open-source data management software ecosystem developed by the Ontario Institute for Cancer Research (https://oicr.on.ca/).***
