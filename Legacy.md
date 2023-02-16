@@ -1,5 +1,7 @@
 Hello World
 
+Spec: Support multiple studies in SONG client   configuration
+
 # User story 1:
 
 As a submitter with write access to multiple studies, I would like to be able to config the SONG client once with all studies and related tokens, so that I don't need to supply token at the time running SONG client.
