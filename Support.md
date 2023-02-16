@@ -3,8 +3,4 @@
 
 ## Contacting support
 
-Join our Overture [slack channel](http://slack.overture.bio/), our support team is available on slack from 9 am to 5 pm Eastern Time, Monday to Friday
-
-## Service level agreement:
-
-Our support team is committed to providing our services to our users promptly. You can expect responses to your support requests within one business day.
+Join our Overture [slack channel](http://slack.overture.bio/). Our team is available on slack from 9 am to 5 pm Eastern Time, Monday to Friday. Our team is committed to assisting users and developers promptly. You can expect responses to your support requests within one business day.
