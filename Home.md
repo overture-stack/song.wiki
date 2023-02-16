@@ -1,4 +1,4 @@
-## Table of Contents:
+### Table of Contents:
 
 - [Home](https://github.com/overture-stack/song/wiki/Home)
 - [Developer Setup](https://github.com/overture-stack/song/wiki/Project-Overview)
