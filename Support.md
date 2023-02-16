@@ -3,4 +3,9 @@
 
 ## Contacting support
 
-Join our Overture [slack channel](http://slack.overture.bio/). Our team is available on slack from 9 am to 5 pm Eastern Time, Monday to Friday. Our team is committed to assisting users and developers promptly. You can expect responses to your support requests within one business day.
+You can contact our team for assistance if you can't find your answer within our resources. Here's how:
+
+- Join our Overture [slack channel](http://slack.overture.bio/): Our team is available on slack from 9 am to 5 pm Eastern Time, Monday to Friday
+- Send us an email at [contact@overture.bio](mailto:contact@overture.bio): A member of our team will get back to you as soon as possible
+
+We are committed to assisting users and developers promptly. You can expect responses to your support requests within one to two business days.
