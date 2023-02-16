@@ -6,7 +6,7 @@ Describe the overall architecture of the software system, including the main com
 
 Describe the main components of the software system in more detail, including their functions and responsibilities.
 
-#### Integrations
+### Integrations
 
 ### Technologies
 
