@@ -1,5 +1,3 @@
-## Song Developer Wiki
-
 Welcome to the song developer wiki blurp.
 
 ### Project Description
