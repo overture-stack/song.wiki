@@ -1,4 +1,4 @@
-Hello World
+Hello World, this is content that existed in the wiki before the documentation update 
 
 Spec: Support multiple studies in SONG client   configuration
 
