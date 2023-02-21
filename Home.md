@@ -1,4 +1,4 @@
-## Welcome to the Song developer wiki
+### Welcome to the Song developer wiki
 
 We're excited to have you here! This wiki is here to help you develop and implement Song within your software stack. Our success leans on the strength of our community, and we're committed to building a vibrant and supportive community around Overture. Your input is incredibly valuable, and we want to make sure you know how much we appreciate it. 
 
