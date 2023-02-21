@@ -1,8 +1,6 @@
 <!--- Check out our [FAQs](https://github.com/overture-stack/song/wiki/FAQs): Our FAQs section covers the most common questions users have about the software
 - Check out our [troubleshooting](https://github.com/overture-stack/ego/wiki/troubleshooting) page: Our troubleshooting page provides steps for diagnosing and resolving common issues users may encounter when using the software-->
 
-## Getting support
-
 If you can't find your answer within our resources you can contact our team through the following channels:
 
 - Join our Overture [slack channel](http://slack.overture.bio/): Our team is available on slack from 9 am to 5 pm Eastern Time, Monday to Friday
