@@ -20,13 +20,15 @@ When submitting an issue or feature request, please include a detailed descripti
 
 ### Pull Requests
 
-We welcome and encourage pull requests from the community. Before submitting a pull request, please make sure your code follows these guidelines:
+We welcome and encourage pull requests from the community. 
+
+**Before submitting a pull request, please ensure your code follows these guidelines:**
 
 The code should be well-documented and readable.
 The code should be tested.
 Pull requests should be accompanied by a clear description of the changes made and why they are necessary.
 
-To get started contributing to the Overture-Stack, follow these steps:
+**To get started contributing to the Overture-Stack, follow these steps:**
 
 1. Fork the repository.
 2. Clone your forked repository to your local machine.
@@ -35,13 +37,13 @@ To get started contributing to the Overture-Stack, follow these steps:
 5. Push your changes to your forked repository.
 6. Create a pull request to the main repository.
 
-When submitting a pull request, please follow these steps:
+**When submitting a pull request, please follow these steps:**
 
 1. Fork the repository and create a new branch for your changes.
 2. Make your changes, commit them, and push them to your branch.
 3. Create a pull request detailing your changes and why they are necessary.
 
-We use GitHub issues and pull requests for communication-related to code changes. For general discussion, feel free to join our slack channel.
+We use GitHub issues and pull requests for communication-related to code changes. For general discussion, feel free to join our [slack channel](http://slack.overture.bio/).
 
 Thank you for contributing to Overture-Stack!
 
