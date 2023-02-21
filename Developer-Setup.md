@@ -1,24 +1,24 @@
-### Setting up the development environment
+## Setting up the development environment
 
 *Provide a step-by-step guide for setting up the development environment and installing any necessary tools or libraries.*
 
-### Usage
+## Usage
 
 *Include basic examples of interacting with the software once the environment is set up and running on a server (or locally).*
 
-### Contribution Guidelines
+## Contribution Guidelines
 
 We appreciate your interest in contributing to this project! Please take the time to read and follow these guidelines before submitting your contributions.
 
 By participating in this project, you are expected to abide by the [Code of Conduct](https://github.com/overture-stack/SONG/blob/readme-update/code_of_conduct.md). Please take the time to read it carefully before contributing.
 
-#### Issues and Feature Requests
+### Issues and Feature Requests
 
 Before opening a new issue or feature request, please check if a similar one already exists. If so, please add a comment to the existing issue instead of creating a new one.
 
 When submitting an issue or feature request, please include a detailed description of the problem or feature you would like to see, along with any relevant code, error messages, or screenshots. This will help us better understand the issue and respond more efficiently.
 
-##### Pull Requests
+### Pull Requests
 
 We welcome and encourage pull requests from the community. Before submitting a pull request, please make sure your code follows these guidelines:
 
@@ -45,4 +45,4 @@ We use GitHub issues and pull requests for communication-related to code changes
 
 Thank you for contributing to Overture-Stack!
 
-### License information
+## License information
