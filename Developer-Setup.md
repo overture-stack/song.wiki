@@ -10,9 +10,7 @@
 
 We appreciate your interest in contributing to this project! Please take the time to read and follow these guidelines before submitting your contributions.
 
-#### Code of Conduct
-
-By participating in this project, you are expected to abide by the [Code of Conduct](https://github.com/overture-stack/song/CODE_OF_CONDUCT.md). Please take the time to read it carefully before contributing.
+By participating in this project, you are expected to abide by the [Code of Conduct](https://github.com/overture-stack/SONG/blob/readme-update/code_of_conduct.md). Please take the time to read it carefully before contributing.
 
 #### Issues and Feature Requests
 
@@ -28,14 +26,6 @@ The code should be well-documented and readable.
 The code should be tested.
 Pull requests should be accompanied by a clear description of the changes made and why they are necessary.
 
-When submitting a pull request, please follow these steps:
-
-1. Fork the repository and create a new branch for your changes.
-2. Make your changes, commit them, and push them to your branch.
-3. Create a pull request detailing your changes and why they are necessary.
-
-#### Contribution Workflow
-
 To get started contributing to the Overture-Stack, follow these steps:
 
 1. Fork the repository.
@@ -45,7 +35,11 @@ To get started contributing to the Overture-Stack, follow these steps:
 5. Push your changes to your forked repository.
 6. Create a pull request to the main repository.
 
-#### Communication
+When submitting a pull request, please follow these steps:
+
+1. Fork the repository and create a new branch for your changes.
+2. Make your changes, commit them, and push them to your branch.
+3. Create a pull request detailing your changes and why they are necessary.
 
 We use GitHub issues and pull requests for communication-related to code changes. For general discussion, feel free to join our slack channel.
 
