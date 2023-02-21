@@ -53,4 +53,4 @@ By contributing to the Overture-Stack project, you agree to release your contrib
 
 You can find a copy of the full license text [linked here](https://github.com/overture-stack/SONG/blob/develop/LICENSE).
 
-If you have any questions or concerns about the license you can contact us at [contact@overture.bio](mailto:contact@overture.bio) or through our [slack channel].
+If you have any questions or concerns about the license you can contact us at [contact@overture.bio](mailto:contact@overture.bio) or through our [slack channel](http://slack.overture.bio/).
