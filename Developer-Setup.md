@@ -8,15 +8,11 @@
 
 ## Contribution Guidelines
 
-We appreciate your interest in contributing to this project! Please take the time to read and follow these guidelines before submitting your contributions.
-
-By participating in this project, you are expected to abide by the [Code of Conduct](https://github.com/overture-stack/SONG/blob/readme-update/code_of_conduct.md). Please take the time to read it carefully before contributing.
+We appreciate your interest in contributing to this project! Please take the time to read and follow these guidelines before submitting your contributions. By participating in this project, you are expected to abide by the [Code of Conduct](https://github.com/overture-stack/SONG/blob/readme-update/code_of_conduct.md). Please take the time to read it carefully before contributing.
 
 ### Issues and Feature Requests
 
-Before opening a new issue or feature request, please check if a similar one already exists. If so, please add a comment to the existing issue instead of creating a new one.
-
-When submitting an issue or feature request, please include a detailed description of the problem or feature you would like to see, along with any relevant code, error messages, or screenshots. This will help us better understand the issue and respond more efficiently.
+Before opening a new issue or feature request, please check if a similar one already exists. If so, please add a comment to the existing issue instead of creating a new one. When submitting an issue or feature request, please include a detailed description of the problem or feature you would like to see, along with any relevant code, error messages, or screenshots. This will help us better understand the issue and respond more efficiently.
 
 ### Pull Requests
 
@@ -24,9 +20,9 @@ We welcome and encourage pull requests from the community.
 
 **Before submitting a pull request, please ensure your code follows these guidelines:**
 
-The code should be well-documented and readable.
-The code should be tested.
-Pull requests should be accompanied by a clear description of the changes made and why they are necessary.
+- The code should be well-documented and readable.
+- The code should be tested.
+- Pull requests should be accompanied by a clear description of the changes made and why they are necessary.
 
 **To get started contributing to the Overture-Stack, follow these steps:**
 
