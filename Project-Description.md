@@ -41,4 +41,14 @@ The following table outlines the core services within the Overture genomics tool
 
 ## Technologies Used
 
-*Describe the technologies or frameworks that the project uses. This can include programming languages, libraries, and other tools*
+Song is a Java Application written using Spring Boot. 
+
+This is a list of primary technologies used and the versions used for development and testing. External dependencies such as databases may work with different versions than listed but may be untested.
+
+| Technology                                 | Version | Description                                                                                                                                           |
+| ------------------------------------------ | ------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Java](https://www.oracle.com/ca-en/java/) | 11      | Primary programming language                                                                                                                          |
+| [Spring Boot](https://spring.io/)          | 2.6.6   | Application framework                                                                                                                                 |
+| [PostgreSQL](https://www.postgresql.org/)  | 11.1    | Database                                                                                                                                              |
+| [Kafka](https://kafka.js.org/)             | 2.2*    | **Optional** - Messaging system to inform other applications of updates to Song Analysis data.<br/> *: Likely supports newer versions without issues. |
+
