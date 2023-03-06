@@ -1,12 +1,8 @@
 ## Song developer wiki
 
-Welcome!
+We're excited to have you here. This wiki is here to help you develop and implement Song within your software stack. Please don't hesitate to contact us with any questions, comments, or suggestions. We're here to help and can't wait to see what you create. Thank you for being a part of the Overture-Stack community!
 
-We're excited to have you here. This wiki is here to help you develop and implement Song within your software stack. Our success leans on the strength of our community, and we're committed to building a vibrant and supportive community around Overture. Your input is incredibly valuable, and we want to make sure you know how much we appreciate it. 
-
-Please don't hesitate to contact us with any questions, comments, or suggestions. We're here to help and can't wait to see what you create. Thank you for being a part of the Overture-Stack community!
-
-*From the [Genome Informatics team](https://oicr.on.ca/programs/genome-informatics/) at [Ontario's Institute for Cancer Research](https://oicr.on.ca/)*
+[Genome Informatics team](https://oicr.on.ca/programs/genome-informatics/) at [Ontario's Institute for Cancer Research](https://oicr.on.ca/)
 
 ***
 
