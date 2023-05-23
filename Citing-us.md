@@ -1,4 +1,4 @@
-If you use Overture software in your projects, you can kindly acknowledge us by citing us in your code, web pages, reports, or publications. Please also inform us of the citation at [contact@overture.bio](mailto:contact@overture.bio) or through our [slack channel](http://slack.overture.bio/)
+If you use Overture software in your projects, please acknowledge us by citing us in your code, web pages, reports, or publications. Please also inform us of the citation at [contact@overture.bio](mailto:contact@overture.bio) or through our [slack channel](http://slack.overture.bio/)
 
 ### Citation Guideline
 
