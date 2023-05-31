@@ -1,10 +1,6 @@
-## Song developer wiki
-
 We're excited to have you here. This wiki is here to help you develop and implement Song within your software stack. Please don't hesitate to contact us with any questions, comments, or suggestions. We're here to help and can't wait to see what you create. Thank you for being a part of the Overture-Stack community!
 
 [Genome Informatics team](https://oicr.on.ca/programs/genome-informatics/) at [Ontario's Institute for Cancer Research](https://oicr.on.ca/)
-
-***
 
 ### Table of Contents
 
@@ -15,15 +11,6 @@ We're excited to have you here. This wiki is here to help you develop and implem
 - [Support](https://github.com/overture-stack/song/wiki/Support)
 - [Citing Us](https://github.com/overture-stack/song/wiki/Citing-us)
 
-### Project Description
+***
 
-If you're new to Song, we recommend you look at this high-level [project description page](https://github.com/overture-stack/song/wiki/Project-Description). 
-
-### Developer Setup
-
-If interested in contributing to our project, check out our [developer setup page](https://github.com/overture-stack/song/wiki/Developer-Setup). This will walk you through setting up your development environment, running the project locally and contributing to this Overture-Stack repository.
-
-### Technical Details
-
-For a deeper dive into our codebase and software architecture, please refer to our [technical details page](https://github.com/overture-stack/song/wiki/Technical-Details).
 
