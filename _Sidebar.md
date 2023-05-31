@@ -7,8 +7,8 @@
 ### [API Documentation](https://github.com/overture-stack/song/wiki/API-Documentation)
 ### [Technical Details](https://github.com/overture-stack/song/wiki/Technical-Details)
 ***
-### [Support](https://github.com/overture-stack/song/wiki/Support)
 ### [Contribution Guidelines](https://github.com/overture-stack/song/wiki/Contribution-Guidelines)
+### [Support](https://github.com/overture-stack/song/wiki/Support)
 ### [License](https://github.com/overture-stack/SONG/wiki/License)
 ### [Citing Us](https://github.com/overture-stack/song/wiki/Citing-us)
 
