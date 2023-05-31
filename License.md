@@ -1,4 +1,4 @@
-## License information
+## License
 
 Overture-Stack is licensed under the GNU Affero General Public License v3.0. This license is a copyleft license that ensures that any modifications or improvements made to the software are released under the same license. The GNU AGPLv3.0 is similar to the GNU GPL v3.0, but includes an additional clause that covers the use of the software over a network.
 
