@@ -1,21 +1,33 @@
-## Setting up the development environment
+## Table of Contents
+
+- [Setting up the development environment](#Setting-up-the-development-enviorment)
+    - [Standalone song-server](#Standaline-song--server)
+    - [Docker for Song](#Docker-for-Song)
+- [Usage](#Usage)
+    - [Using Docker for Song](#Standaline-song--server)
+    - [Using Java SDK for Song](#Using-Java-SDK-for-Song)
+    - [Using Java song-client](#Using-Java-song--client)
+    - [Using Python SDK for Song](#Using-Python-SDK-for-Song)
+    - [Song GO Client](#Song-GO-client)
+
+# Setting up the development environment
 
 There are two ways to set up a song-server in a development environment:
 ​
 - As a **[Standalone Server](#standalone-song-server)** (requires dependent services)
 - Or in a **[Docker environment](#docker-for-song)**
 
-### Standalone song-server
+## Standalone song-server
 
-#### Clone the Song Repository
+### Clone the Song Repository
 
-Clone the Song repository to your local computer 
+Clone the Song repository to your local computer:
 
 ```bash
 git clone https://github.com/overture-stack/SONG.git
 ```
 
-#### Build
+### Build
 
 [JDK11](https://www.oracle.com/ca-en/java/technologies/downloads/) and [Maven3](https://maven.apache.org/download.cgi) are required to set up this service.
 ​
@@ -25,7 +37,7 @@ To build the song-server run the following command from the Song directory:
 mvn clean install
 ```
 
-#### Start the server
+### Start the server
 
 Before running your song-server, ensure that your local machine is connected and running the following dependent services:
 ​
@@ -42,7 +54,6 @@ Run the following command to start the song-server:
 cd song-server/
 mvn spring-boot:run -Dspring-boot.run.profiles=noSecurityDev,kafka
 ```
-​
 >**Warning:**
 > This guide is meant to demonstrate the configuration and usage of SONG for development purposes and is ***not intended for production***. If you ignore this warning and use this in any public or production environment, please remember to use Spring profiles accordingly. For production, use the following profiles: **Kafka,prod,secure,score-client-cred,default**.
 
@@ -55,7 +66,7 @@ For more information on the different targets, run `make help` or read the comme
 > Note:
 We will need an internet connection for the *make* command, which may take several minutes to build. No external services are required for the *make* command.
 
-#### Start song-server and all dependencies.
+### Start song-server and all dependencies.
 
 To start song-server and all dependencies, use the following command:
 ​
@@ -63,7 +74,7 @@ To start song-server and all dependencies, use the following command:
 make clean start-song-server
 ```
 
-#### Start the song-server (Mac M1 Users)
+### Start the song-server (Mac M1 Users)
 
 On a Mac M1 you must set the Docker BuildKit environment variable to the legacy builder.
 ​
@@ -71,7 +82,7 @@ On a Mac M1 you must set the Docker BuildKit environment variable to the legacy 
 DOCKER_BUILDKIT=0 make clean start-song-server
 ```
 
-#### Stop song-server and clean up
+### Stop song-server and clean up
 
 To clean everything, including killing all services, maven cleaning, and removing generated files/directories, use the following command:
 ​
