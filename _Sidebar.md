@@ -6,5 +6,8 @@
 ### [Technical Details](https://github.com/overture-stack/song/wiki/Technical-Details)
 ***
 ### [Support](https://github.com/overture-stack/song/wiki/Support)
+### [Contribution Guidelines](https://github.com/overture-stack/song/wiki/contribution-guidelines)
+### [License Guidelines](https://github.com/overture-stack/song/wiki/license-guidlines)
 ### [Citing Us](https://github.com/overture-stack/song/wiki/Citing-us)
+
 ***
