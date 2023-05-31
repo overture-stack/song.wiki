@@ -38,7 +38,7 @@ Song interacts with a required companion application, Score, which manages file 
 
 As part of the Overture genomics toolkit, Song can be used with additional integrations, including:
 - Event streaming Built-in support for [Apache Kafka event streaming](https://kafka.apache.org/intro).
-- [Maestro](https://github.com/overture-stack/maestro): Song is built to natively integrate with Maestro, which can index multiple song repositories into a single Elasticsearch index
+- [Maestro:](https://github.com/overture-stack/maestro) Song is built to natively integrate with Maestro, which can index multiple song repositories into a single Elasticsearch index
 
 The following table outlines the core services within the Overture genomics toolkit:
 
