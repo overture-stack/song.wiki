@@ -1,3 +1,5 @@
+The API Documentation for the Song server is documented by Swagger Docs and can be accessed locally through the following URL: http://localhost:8080/swagger-ui.html
+
 ## Table of Contents: 
 
 - [Using Docker for Song](#Standaline-song--server)
@@ -5,11 +7,6 @@
 - [Using Java song-client](#Using-Java-song--client)
 - [Using Python SDK for Song](#Using-Python-SDK-for-Song)
 - [Song GO Client](#Song-GO-client)
-
-# Usage
-
-The API Documentation for the Song server is documented by Swagger Docs and can be accessed locally through the following URL: http://localhost:8080/swagger-ui.html
-
 
 ## Using Docker for Song
 
