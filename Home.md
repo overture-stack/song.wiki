@@ -11,6 +11,3 @@ We're excited to have you here. This wiki is here to help you develop and implem
 - [Support](https://github.com/overture-stack/song/wiki/Support)
 - [Citing Us](https://github.com/overture-stack/song/wiki/Citing-us)
 
-***
-
-
