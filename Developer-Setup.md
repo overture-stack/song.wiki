@@ -9,7 +9,11 @@ There are two ways to set up a song-server in a development environment:
 
 #### Clone the Song Repository
 
-Clone the Song repository to your local computer: https://github.com/overture-stack/SONG.git
+Clone the Song repository to your local computer 
+
+```bash
+git clone https://github.com/overture-stack/SONG.git
+```
 
 #### Build
 
