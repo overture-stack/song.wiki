@@ -1,0 +1,1 @@
+The API Documentation for the Song server is documented by Swagger Docs and can be accessed locally through the following URL: http://localhost:8080/swagger-ui.html
