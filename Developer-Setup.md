@@ -1,11 +1,3 @@
-## Table of Contents
-
-- [Setting up the development environment](#Setting-up-the-development-enviorment)
-    - [Standalone song-server](#Standaline-song--server)
-    - [Docker for Song](#Docker-for-Song)
-
-# Setting up the development environment
-
 There are two ways to set up a song-server in a development environment:
 ​
 - As a **[Standalone Server](#standalone-song-server)** (requires dependent services)
