@@ -7,7 +7,7 @@
 ***
 ### [Support](https://github.com/overture-stack/song/wiki/Support)
 ### [Contribution Guidelines](https://github.com/overture-stack/song/wiki/Contribution-Guidelines)
-### [License Information](https://github.com/overture-stack/song/wiki/License-Information)
+### [License](https://github.com/overture-stack/SONG/wiki/License)
 ### [Citing Us](https://github.com/overture-stack/song/wiki/Citing-us)
 
 ***
